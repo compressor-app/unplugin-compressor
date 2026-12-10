@@ -1,6 +1,6 @@
 {
   "name": "unplugin-compressor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Compress the images of your build with Compressor: a plugin for Vite, Rollup, Rolldown, webpack, Rspack, esbuild and Next.js",
   "keywords": [
     "compressor",
