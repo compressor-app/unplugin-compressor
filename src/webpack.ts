@@ -1,3 +1,3 @@
-import { unplugin } from "./index";
+import { webpack } from "./index";
 
-export default unplugin.webpack;
+export default webpack;

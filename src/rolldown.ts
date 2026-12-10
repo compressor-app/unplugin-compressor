@@ -1,3 +1,3 @@
-import { unplugin } from "./index";
+import { rolldown } from "./index";
 
-export default unplugin.rolldown;
+export default rolldown;

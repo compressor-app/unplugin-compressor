@@ -10,7 +10,5 @@ export default defineConfig({
     // module.exports = plugin for the entries with only a default export, so
     // require("unplugin-compressor/webpack") is the plugin itself.
     cjsInterop: true,
-    splitting: true,
-    // unplugin is ESM only; bundled so that require() works on every supported Node.
-    noExternal: ["unplugin"]
+    splitting: true
 });

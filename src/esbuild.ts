@@ -1,3 +1,3 @@
-import { unplugin } from "./index";
+import { esbuild } from "./index";
 
-export default unplugin.esbuild;
+export default esbuild;

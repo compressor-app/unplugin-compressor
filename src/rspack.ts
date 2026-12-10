@@ -1,3 +1,3 @@
-import { unplugin } from "./index";
+import { rspack } from "./index";
 
-export default unplugin.rspack;
+export default rspack;

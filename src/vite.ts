@@ -1,3 +1,3 @@
-import { unplugin } from "./index";
+import { vite } from "./index";
 
-export default unplugin.vite;
+export default vite;
