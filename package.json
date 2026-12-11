@@ -10,6 +10,7 @@
     "unplugin",
     "vite-plugin",
     "rollup-plugin",
+    "rolldown-plugin",
     "webpack-plugin",
     "rspack-plugin",
     "esbuild-plugin",
@@ -17,7 +18,7 @@
   ],
   "author": "Compressor",
   "license": "MIT",
-  "homepage": "https://compressor.app/integrations",
+  "homepage": "https://compressor.app/integrations/vite",
   "repository": {
     "type": "git",
     "url": "https://github.com/compressor-app/unplugin-compressor"
@@ -138,6 +139,7 @@
     "@types/node": "^20.19.43",
     "esbuild": "^0.27.0",
     "eslint": "^9.39.5",
+    "rolldown": "^1.5.0",
     "rollup": "^4.50.0",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3",
@@ -145,5 +147,20 @@
     "vite": "^7.0.0",
     "vitest": "^3.2.7",
     "webpack": "^5.100.0"
+  },
+  "compatiblePackages": {
+    "schemaVersion": 1,
+    "vite": {
+      "type": "compatible",
+      "versions": "^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0"
+    },
+    "rollup": {
+      "type": "compatible",
+      "versions": "^4.0.0"
+    },
+    "rolldown": {
+      "type": "compatible",
+      "versions": "^1.0.0"
+    }
   }
 }

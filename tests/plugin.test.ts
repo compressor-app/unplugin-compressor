@@ -6,6 +6,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { compressDirectory, type Options } from "../src/index";
 import esbuildPlugin from "../src/esbuild";
 import { withCompressor } from "../src/next";
+import rolldownPlugin from "../src/rolldown";
 import rollupPlugin from "../src/rollup";
 import vitePlugin from "../src/vite";
 import webpackPlugin from "../src/webpack";
@@ -211,6 +212,19 @@ describe("a real build", () => {
 
         const emit = emits("assets/hero.png");
         const bundle = await rollup({ input: path.join(dir, "main.js"), plugins: [emit, rollupPlugin(options())] });
+
+        await bundle.write({ dir: path.join(dir, "dist") });
+        await bundle.close();
+
+        expect(images(path.join(dir, "dist"))).toEqual([["assets/hero.png", 2000]]);
+    });
+
+    it("with Rolldown", async () => {
+        const { rolldown } = await import("rolldown");
+
+        write("main.js", "export default 1;");
+
+        const bundle = await rolldown({ input: path.join(dir, "main.js"), plugins: [emits("assets/hero.png") as never, rolldownPlugin(options()) as never] });
 
         await bundle.write({ dir: path.join(dir, "dist") });
         await bundle.close();
