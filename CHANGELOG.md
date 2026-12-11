@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/compressor-app/unplugin-compressor/compare/v1.0.1...v1.0.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* say which Vite, Rollup and Rolldown versions the plugin works with ([f371f08](https://github.com/compressor-app/unplugin-compressor/commit/f371f0868a681ed44614b45825bce666eeab620b))
+
 ## [1.0.1](https://github.com/compressor-app/unplugin-compressor/compare/v1.0.0...v1.0.1) (2026-12-10)
 
 
