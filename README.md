@@ -4,6 +4,8 @@
 
 Compresses the images of your build with [Compressor](https://compressor.app). One plugin for **Vite**, **Rollup**, **Rolldown**, **webpack**, **Rspack**, **esbuild** and **Next.js**.
 
+Overview, examples and recipes: [compressor.app/integrations/vite](https://compressor.app/integrations/vite)
+
 - Runs after a production build, on the images the build wrote: imported images, and whatever else lands in the output folder (the `public` folder of Vite, copied files).
 - Your source files are never changed.
 - Results are cached on disk: an image that did not change is not sent again, so only the first build takes longer.
