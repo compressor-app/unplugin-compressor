@@ -2,6 +2,8 @@
 
 [![npm](https://img.shields.io/npm/v/unplugin-compressor.svg)](https://www.npmjs.com/package/unplugin-compressor) [![CI](https://github.com/compressor-app/unplugin-compressor/actions/workflows/ci.yml/badge.svg)](https://github.com/compressor-app/unplugin-compressor/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+> **Try Compressor free.** Every account starts with 200 MB of compression and full API access. No credit card needed. [Create a free account](https://app.compressor.app/signup?utm_source=github&utm_medium=readme&utm_campaign=unplugin-compressor)
+
 Compresses the images of your build with [Compressor](https://compressor.app). One plugin for **Vite**, **Rollup**, **Rolldown**, **webpack**, **Rspack**, **esbuild** and **Next.js**.
 
 Overview, examples and recipes: [compressor.app/integrations/vite](https://compressor.app/integrations/vite)
